@@ -18,6 +18,7 @@ const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=Y
 const BUILTIN_BROCHURES = [
   { id: 'christmas', title: 'Christmas 2026', sub: 'Five new charms in 916 gold', pages: 13, cover: 'media/v4/xmas-cover.webp' },
   { id: 'cny-2027', title: 'Chinese New Year 2027', sub: 'Three goat pendants in 916 gold', pages: 10, cover: 'media/v4/cny-cover.webp' },
+  { id: 'cny-2027-blessings', title: 'Golden Blessings', sub: 'Lucky charms in 916 gold and a 1 g zodiac gold bar', pages: 16, cover: 'media/v4/cnyb-cover.webp' },
   { id: 'baby-2027', title: 'Baby 2027', sub: 'Little bangles and charm bracelets in 916 gold', pages: 13, cover: 'media/v4/baby-cover.webp' },
   { id: 'collection', title: 'The Collection 2026', sub: 'Thirteen designs in five collections', pages: 16, cover: 'media/v4/ed-flatlay.webp' },
   { id: 'gift', title: 'The Gift Edit', sub: 'Six designs to give, tied by hand', pages: 7, cover: 'media/v4/yixing-box.webp' },
@@ -1215,8 +1216,9 @@ const SCHEMAS = {
       { title: 'Product', fields: [
         { key: 'name', label: 'Name', type: 'text', required: true, placeholder: 'Colonne' },
         { key: 'id', label: 'Reference', type: 'ref', required: true, half: true, hint: 'Your product code, e.g. P3843-A. When the catalogue has a product with this reference, the website shows the catalogue’s.' },
-        { key: 'kind', label: 'Type', type: 'select', half: true, options: ['Bracelet', 'Charm', 'Necklace', 'Pendant', 'Bangle', 'Ring', 'Earrings'] },
+        { key: 'kind', label: 'Type', type: 'select', half: true, options: ['Bracelet', 'Charm', 'Necklace', 'Pendant', 'Bangle', 'Ring', 'Earrings', 'Gold bar'] },
         { key: 'collection', label: 'Collection', type: 'select', empty: 'No collection', options: () => values('collections').slice().sort(byOrder).map(c => [c.id, c.name || c.id]) },
+        { key: 'no_ref', label: 'No reference code', type: 'toggle', half: true, hint: 'For a piece sold without a code, such as a gold bar: the website shows its name only, never the reference above.' },
       ] },
       { title: 'Photos and video', fields: [
         { key: 'images', label: 'Photos', type: 'images', folder: 'products', max: [1500, 1875], limit: 8, hint: 'The first photo is the cover on cards. Portrait 4:5 (1200 × 1500) looks best; photos are resized and compressed for you.' },
