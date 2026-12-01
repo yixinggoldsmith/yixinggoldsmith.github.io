@@ -1,0 +1,77 @@
+{
+  "title": "Chinese New Year 2027: Golden Blessings",
+  "title_ms": "Tahun Baru Cina 2027: Berkat Emas",
+  "title_zh": "2027 新春：金福迎春",
+  "slug": "cny-2027-blessings",
+  "active": true,
+  "start": "2026-12-01",
+  "end": "2027-02-28",
+  "announcements": [
+    {
+      "text": "Golden Blessings: lucky charms in 916 gold and a 1 g zodiac gold bar for Chinese New Year 2027",
+      "text_ms": "Berkat Emas: loket dan rantai tuah emas 916 serta jongkong emas zodiak 1 g untuk Tahun Baru Cina 2027",
+      "text_zh": "金福迎春：916金吉祥饰品与1克生肖金条，迎接2027新春",
+      "link_label": "Flip through the e-Brochure",
+      "link_label_ms": "Selak e-Brosur",
+      "link_label_zh": "翻阅电子目录",
+      "link": "#brochure-cny-2027-blessings"
+    }
+  ],
+  "hero": {
+    "media": "video",
+    "video": "media/uploads/videos/cny-2027-blessings-banner.mp4",
+    "image": "media/uploads/images/cny-2027-blessings-banner-poster.webp",
+    "mobile_image": "",
+    "title": "Golden *blessings*",
+    "title_ms": "Berkat *emas*",
+    "title_zh": "金*福*迎春",
+    "subtitle": "Abacus charms, lucky coins and a 1 g zodiac gold bar for Chinese New Year 2027",
+    "subtitle_ms": "Loket sempoa, syiling tuah dan jongkong emas zodiak 1 g untuk Tahun Baru Cina 2027",
+    "subtitle_zh": "算盘吊坠、古钱手链与1克生肖金条，迎接2027新春",
+    "button_label": "Explore now",
+    "button_label_ms": "Terokai sekarang",
+    "button_label_zh": "立即探索",
+    "button_link": "#brochure-cny-2027-blessings",
+    "text": "light",
+    "focus": "centre"
+  },
+  "products": {
+    "title": "Golden Blessings",
+    "title_ms": "Berkat Emas",
+    "title_zh": "金福迎春",
+    "items": [
+      "A03-E1009P",
+      "A03-E2007P",
+      "A03-E6004P",
+      "P4376",
+      "P4378-C",
+      "P4379-C",
+      "P2701",
+      "P4378-D",
+      "P4379-A",
+      "zodiac-sheep-bar",
+      "A03-B2005B",
+      "B4363-B",
+      "A03-B2004B",
+      "B4341-C",
+      "B4365",
+      "B4366",
+      "B4406",
+      "B4456",
+      "P4456",
+      "N4342",
+      "P4329",
+      "P4330",
+      "P4331"
+    ]
+  },
+  "promos": [],
+  "editorial": {},
+  "tile": {
+    "image": "media/uploads/images/tile-cnyb-blessings-lock.webp",
+    "button_label": "Explore Golden Blessings",
+    "button_label_ms": "Terokai Berkat Emas",
+    "button_label_zh": "探索金福迎春系列",
+    "button_link": "#collection-cny-2027-blessings"
+  }
+}
