@@ -1,0 +1,38 @@
+{
+  "id": "A03-B2005B",
+  "name": "Two Coins Luck Bead Bracelet",
+  "name_ms": "Rantai Tangan Manik Tuah Dua Syiling",
+  "name_zh": "双钱转运珠手链",
+  "collection": "cny-2027-blessings",
+  "kind": "Bracelet",
+  "parts": [
+    "Cable chain",
+    "Engraved luck bead",
+    "Two lucky coins"
+  ],
+  "parts_ms": [
+    "Rantai kabel",
+    "Manik tuah berukir",
+    "Dua syiling tuah"
+  ],
+  "parts_zh": [
+    "链身",
+    "雕花转运珠",
+    "两枚古钱"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "5.10 g",
+  "price": "",
+  "description": "An engraved luck bead between two lucky coins, one set in the chain and one swinging free: wealth that keeps flowing in.",
+  "description_ms": "Manik tuah berukir di antara dua syiling tuah, satu pada rantai dan satu lagi tergantung bebas: rezeki yang terus mengalir masuk.",
+  "description_zh": "雕花转运珠配两枚古钱，一枚嵌于链中，一枚垂坠摇曳，寓意财源滚滚。",
+  "images": [
+    "media/uploads/products/a03-b2005b-two-coins-bracelet-1.webp",
+    "media/uploads/products/a03-b2005b-two-coins-bracelet-2.webp"
+  ],
+  "video": "media/uploads/videos/a03-b2005b-two-coins-bracelet.mp4",
+  "order": 31,
+  "show": true
+}

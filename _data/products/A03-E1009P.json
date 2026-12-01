@@ -1,0 +1,38 @@
+{
+  "id": "A03-E1009P",
+  "name": "Hundred Blessings Lock",
+  "name_ms": "Kunci Seratus Berkat",
+  "name_zh": "百福锁",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Ruyi-cloud lock",
+    "百福锁 plaque",
+    "Three gold bells"
+  ],
+  "parts_ms": [
+    "Kunci awan ruyi",
+    "Plat 百福锁",
+    "Tiga loceng emas"
+  ],
+  "parts_zh": [
+    "如意云锁",
+    "“百福锁”字牌",
+    "三颗金铃铛"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "3.15 g",
+  "price": "",
+  "description": "A ruyi-cloud lock with a honeycomb border and the words 百福锁, a hundred blessings, with three gold bells that chime softly: an old wish for a long and blessed life.",
+  "description_ms": "Kunci berbentuk awan ruyi dengan bingkai corak sarang lebah dan tulisan 百福锁, seratus berkat, serta tiga loceng emas yang berdenting lembut: doa lama untuk hidup yang panjang dan diberkati.",
+  "description_zh": "如意云形锁片，蜂巢纹饰边，刻“百福锁”三字，下坠三颗金铃铛轻轻作响，寓意福寿绵长。",
+  "images": [
+    "media/uploads/products/a03-e1009p-hundred-blessings-lock-1.webp",
+    "media/uploads/products/a03-e1009p-hundred-blessings-lock-2.webp"
+  ],
+  "video": "media/uploads/videos/a03-e1009p-hundred-blessings-lock.mp4",
+  "order": 21,
+  "show": true
+}

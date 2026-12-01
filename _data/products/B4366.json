@@ -1,0 +1,36 @@
+{
+  "id": "B4366",
+  "name": "Five Abacus Bracelet",
+  "name_ms": "Rantai Tangan Lima Sempoa",
+  "name_zh": "五算盘手链",
+  "collection": "cny-2027-blessings",
+  "kind": "Bracelet",
+  "parts": [
+    "Oval link chain",
+    "Five abacus luck beads"
+  ],
+  "parts_ms": [
+    "Rantai mata bujur",
+    "Lima manik tuah sempoa"
+  ],
+  "parts_zh": [
+    "椭圆链",
+    "五颗算盘转运珠"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "6.96 g",
+  "price": "",
+  "description": "Five abacus luck beads along an open oval-link chain: a bolder bracelet for a year of good business.",
+  "description_ms": "Lima manik tuah sempoa pada rantai mata bujur yang terbuka: rantai tangan yang lebih menyerlah untuk tahun perniagaan yang baik.",
+  "description_zh": "五颗算盘转运珠串于椭圆链上，大气醒目，祝愿新一年生意兴隆。",
+  "images": [
+    "media/uploads/products/b4366-five-abacus-bracelet-1.webp",
+    "media/uploads/products/b4366-five-abacus-bracelet-2.webp",
+    "media/uploads/products/b4366-five-abacus-bracelet-3.webp"
+  ],
+  "video": "media/uploads/videos/b4366-five-abacus-bracelet.mp4",
+  "order": 35,
+  "show": true
+}

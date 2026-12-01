@@ -1,0 +1,38 @@
+{
+  "id": "B4341-C",
+  "name": "Gourd Charm Bracelet",
+  "name_ms": "Rantai Tangan Loket Labu",
+  "name_zh": "葫芦双色手链",
+  "collection": "cny-2027-blessings",
+  "kind": "Bracelet",
+  "parts": [
+    "Three gourd charms",
+    "White gold diamond-cut beads",
+    "Two-tone"
+  ],
+  "parts_ms": [
+    "Tiga loket labu",
+    "Manik emas putih potongan berlian",
+    "Dua warna"
+  ],
+  "parts_zh": [
+    "三枚葫芦吊饰",
+    "白金车花珠",
+    "双色"
+  ],
+  "gold": "Two-tone 916 gold (2C)",
+  "gold_ms": "Emas 916 dua warna (2C)",
+  "gold_zh": "双色916金（2C）",
+  "weight": "3.27 g",
+  "price": "",
+  "description": "Three sparkling gourd charms for fortune and blessings, with pairs of diamond-cut beads in white gold between them: yellow and white 916 gold in one bracelet.",
+  "description_ms": "Tiga loket labu yang berkilauan untuk tuah dan berkat, dengan sepasang manik emas putih potongan berlian di antaranya: emas 916 kuning dan putih dalam satu rantai tangan.",
+  "description_zh": "三枚闪亮葫芦吊饰寓意福禄，间以成对的白金车花珠：黄白双色916金，集于一条手链。",
+  "images": [
+    "media/uploads/products/b4341-c-gourd-bracelet-1.webp",
+    "media/uploads/products/b4341-c-gourd-bracelet-2.webp"
+  ],
+  "video": "media/uploads/videos/b4341-c-gourd-bracelet.mp4",
+  "order": 32,
+  "show": true
+}

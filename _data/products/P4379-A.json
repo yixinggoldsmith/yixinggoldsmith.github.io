@@ -1,0 +1,35 @@
+{
+  "id": "P4379-A",
+  "name": "Abacus Sea Turtle",
+  "name_ms": "Penyu Sempoa",
+  "name_zh": "算盘海龟",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Sea turtle",
+    "Abacus shell"
+  ],
+  "parts_ms": [
+    "Penyu",
+    "Cengkerang sempoa"
+  ],
+  "parts_zh": [
+    "海龟",
+    "算盘龟壳"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "2.08 g",
+  "price": "",
+  "description": "A sea turtle paddling along with an abacus in its shell, its beads polished bright: a wish for long life and good fortune.",
+  "description_ms": "Penyu yang berenang dengan sempoa di cengkerangnya, maniknya digilap berkilat: doa untuk panjang umur dan tuah.",
+  "description_zh": "海龟悠游，龟壳里藏着一把算盘，算珠光亮：寓意长寿与好运。",
+  "images": [
+    "media/uploads/products/p4379-a-abacus-sea-turtle-1.webp",
+    "media/uploads/products/p4379-a-abacus-sea-turtle-2.webp"
+  ],
+  "video": "media/uploads/videos/p4379-a-abacus-sea-turtle.mp4",
+  "order": 27,
+  "show": true
+}

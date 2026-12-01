@@ -1,0 +1,35 @@
+{
+  "id": "P4378-C",
+  "name": "Abacus Goat",
+  "name_ms": "Kambing Sempoa",
+  "name_zh": "算盘羊",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Openwork goat",
+    "Abacus body"
+  ],
+  "parts_ms": [
+    "Kambing kerawang",
+    "Badan sempoa"
+  ],
+  "parts_zh": [
+    "镂空小羊",
+    "算盘身"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "1.82 g",
+  "price": "",
+  "description": "An openwork goat whose body is a little abacus, beads and all: the zodiac of 2027, counting in a good year.",
+  "description_ms": "Kambing kerawang yang badannya sebuah sempoa kecil, lengkap dengan maniknya: zodiak 2027, mengira tahun yang baik.",
+  "description_zh": "镂空小羊，身体是一把迷你算盘，算珠俱全：2027生肖羊，算出好年头。",
+  "images": [
+    "media/uploads/products/p4378-c-abacus-goat-1.webp",
+    "media/uploads/products/p4378-c-abacus-goat-2.webp"
+  ],
+  "video": "media/uploads/videos/p4378-c-abacus-goat.mp4",
+  "order": 25,
+  "show": true
+}

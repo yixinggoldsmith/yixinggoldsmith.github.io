@@ -1,0 +1,40 @@
+{
+  "id": "zodiac-sheep-bar",
+  "name": "Zodiac Sheep 1 g Gold Bar",
+  "name_ms": "Jongkong Emas Biri-biri Zodiak 1 g",
+  "name_zh": "生肖羊1克金条",
+  "collection": "cny-2027-blessings",
+  "kind": "Gold bar",
+  "parts": [
+    "1 g bar, 10 × 15 mm",
+    "Cute zodiac sheep",
+    "On a red Cute Zodiac Series card"
+  ],
+  "parts_ms": [
+    "Jongkong 1 g, 10 × 15 mm",
+    "Biri-biri zodiak yang comel",
+    "Pada kad merah Cute Zodiac Series"
+  ],
+  "parts_zh": [
+    "1克金条，10 × 15毫米",
+    "可爱生肖羊",
+    "附红色 Cute Zodiac Series 卡"
+  ],
+  "gold": "999.9 fine gold",
+  "gold_ms": "Emas tulen 999.9",
+  "gold_zh": "999.9足金",
+  "weight": "1 g",
+  "price": "",
+  "description": "A 1 g bar of 999.9 fine gold, 10 × 15 mm, with a cute sheep on the front and FINE GOLD 999.9 on the back. Assayed by Emas Assayer Sdn Bhd and presented on a red Cute Zodiac Series card: a gift of gold for the Year of the Goat.",
+  "description_ms": "Jongkong emas tulen 999.9 seberat 1 g, 10 × 15 mm, dengan biri-biri comel di hadapan dan FINE GOLD 999.9 di belakang. Diuji oleh Emas Assayer Sdn Bhd dan dipersembahkan pada kad merah Cute Zodiac Series: hadiah emas untuk Tahun Kambing.",
+  "description_zh": "1克999.9足金金条，尺寸10 × 15毫米，正面为可爱小绵羊，背面印 FINE GOLD 999.9。由 Emas Assayer Sdn Bhd 鉴定，附红色 Cute Zodiac Series 卡，是羊年送金的好礼。",
+  "images": [
+    "media/uploads/products/zodiac-sheep-1g-gold-bar-1.webp",
+    "media/uploads/products/zodiac-sheep-1g-gold-bar-2.webp",
+    "media/uploads/products/zodiac-sheep-1g-gold-bar-3.webp"
+  ],
+  "video": "",
+  "order": 29,
+  "show": true,
+  "no_ref": true
+}

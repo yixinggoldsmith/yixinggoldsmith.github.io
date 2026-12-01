@@ -1,0 +1,38 @@
+{
+  "id": "A03-B2004B",
+  "name": "Luck Bead Bracelet",
+  "name_ms": "Rantai Tangan Manik Tuah",
+  "name_zh": "转运珠手链",
+  "collection": "cny-2027-blessings",
+  "kind": "Bracelet",
+  "parts": [
+    "Fine cable chain",
+    "Diamond-cut luck bead",
+    "Lucky coin link"
+  ],
+  "parts_ms": [
+    "Rantai kabel halus",
+    "Manik tuah potongan berlian",
+    "Penyambung syiling tuah"
+  ],
+  "parts_zh": [
+    "细链",
+    "车花转运珠",
+    "古钱链扣"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "3.70 g",
+  "price": "",
+  "description": "A fine cable chain with a diamond-cut luck bead at its centre, gold beads either side and a little lucky coin: for good luck that keeps turning your way.",
+  "description_ms": "Rantai kabel halus dengan manik tuah potongan berlian di tengah, manik emas di kiri dan kanan serta syiling tuah kecil: supaya tuah sentiasa berpihak kepada anda.",
+  "description_zh": "细链中央串一颗车花转运珠，两侧金珠，再缀一枚小古钱，好运常转。",
+  "images": [
+    "media/uploads/products/a03-b2004b-luck-bead-bracelet-1.webp",
+    "media/uploads/products/a03-b2004b-luck-bead-bracelet-2.webp"
+  ],
+  "video": "media/uploads/videos/a03-b2004b-luck-bead-bracelet.mp4",
+  "order": 30,
+  "show": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "A03-E2007P",
+  "name": "Abacus Gourd",
+  "name_ms": "Labu Sempoa",
+  "name_zh": "算盘葫芦",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Openwork gourd",
+    "Embossed upper bulb",
+    "Diamond-cut abacus beads"
+  ],
+  "parts_ms": [
+    "Labu kerawang",
+    "Bahagian atas bercorak timbul",
+    "Manik sempoa potongan berlian"
+  ],
+  "parts_zh": [
+    "镂空葫芦",
+    "浮雕上肚",
+    "车花算盘珠"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "4.35 g",
+  "price": "",
+  "description": "A gourd for fortune and blessings, its upper bulb embossed and its lower bulb strung with diamond-cut abacus beads: a wish for a year of good business.",
+  "description_ms": "Labu untuk tuah dan berkat, bahagian atasnya bercorak timbul dan bahagian bawahnya berisi manik sempoa potongan berlian: doa untuk perniagaan yang baik sepanjang tahun.",
+  "description_zh": "葫芦寓意福禄，上肚浮雕，下肚串着车花算盘珠，祝愿新一年生意兴隆。",
+  "images": [
+    "media/uploads/products/a03-e2007p-abacus-gourd-1.webp",
+    "media/uploads/products/a03-e2007p-abacus-gourd-2.webp"
+  ],
+  "video": "media/uploads/videos/a03-e2007p-abacus-gourd.mp4",
+  "order": 22,
+  "show": true
+}

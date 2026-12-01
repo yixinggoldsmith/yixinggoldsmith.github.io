@@ -1,0 +1,38 @@
+{
+  "id": "P4376",
+  "name": "Lucky Goat Bar",
+  "name_ms": "Bar Kambing Bertuah",
+  "name_zh": "鸿运羊金牌",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Bar pendant",
+    "Red enamel",
+    "Goat and lucky coins"
+  ],
+  "parts_ms": [
+    "Loket bar",
+    "Enamel merah",
+    "Kambing dan syiling tuah"
+  ],
+  "parts_zh": [
+    "条形吊坠",
+    "红色珐琅",
+    "羊与古钱"
+  ],
+  "gold": "Yellow 916 gold (1C), red enamel",
+  "gold_ms": "Emas 916 kuning (1C), enamel merah",
+  "gold_zh": "黄色916金（1C），红色珐琅",
+  "weight": "2.57 g",
+  "price": "",
+  "description": "A slim bar of 916 gold with a window of red enamel, where a goat leaps among lucky coins: the Year of the Goat, worn close.",
+  "description_ms": "Bar emas 916 yang ramping dengan tingkap enamel merah, tempat seekor kambing melompat di antara syiling tuah: Tahun Kambing, dipakai dekat di hati.",
+  "description_zh": "纤长916金条形吊坠，红色珐琅窗中，小羊在古钱之间跃起，把羊年好运戴在身边。",
+  "images": [
+    "media/uploads/products/p4376-lucky-goat-bar-1.webp",
+    "media/uploads/products/p4376-lucky-goat-bar-2.webp"
+  ],
+  "video": "media/uploads/videos/p4376-lucky-goat-bar.mp4",
+  "order": 24,
+  "show": true
+}

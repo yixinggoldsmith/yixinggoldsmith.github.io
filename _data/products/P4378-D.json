@@ -1,0 +1,35 @@
+{
+  "id": "P4378-D",
+  "name": "Abacus Tortoise",
+  "name_ms": "Kura-kura Sempoa",
+  "name_zh": "算盘龟",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Openwork tortoise",
+    "Abacus shell"
+  ],
+  "parts_ms": [
+    "Kura-kura kerawang",
+    "Cengkerang sempoa"
+  ],
+  "parts_zh": [
+    "镂空小龟",
+    "算盘龟壳"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "1.84 g",
+  "price": "",
+  "description": "A tortoise with its head held high and an abacus for a shell: long life and steady wealth in one small pendant.",
+  "description_ms": "Kura-kura yang mendongak dengan sempoa sebagai cengkerangnya: panjang umur dan rezeki berterusan dalam satu loket kecil.",
+  "description_zh": "昂首的小龟，龟壳是一把算盘：长寿与稳健财运，尽在一枚小吊坠。",
+  "images": [
+    "media/uploads/products/p4378-d-abacus-tortoise-1.webp",
+    "media/uploads/products/p4378-d-abacus-tortoise-2.webp"
+  ],
+  "video": "media/uploads/videos/p4378-d-abacus-tortoise.mp4",
+  "order": 26,
+  "show": true
+}

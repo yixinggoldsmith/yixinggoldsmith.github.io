@@ -1,0 +1,39 @@
+{
+  "id": "B4363-B",
+  "name": "Three Coins Bracelet",
+  "name_ms": "Rantai Tangan Tiga Syiling",
+  "name_zh": "三古钱手链",
+  "collection": "cny-2027-blessings",
+  "kind": "Bracelet",
+  "parts": [
+    "Cable chain",
+    "Three lucky coins",
+    "Gold beads"
+  ],
+  "parts_ms": [
+    "Rantai kabel",
+    "Tiga syiling tuah",
+    "Manik emas"
+  ],
+  "parts_zh": [
+    "链身",
+    "三枚古钱",
+    "金珠"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "2.94 g",
+  "price": "",
+  "description": "Three lucky coins with square holes, spaced along a fine chain with small gold beads: an old sign of wealth, light enough to wear every day.",
+  "description_ms": "Tiga syiling tuah berlubang segi empat, dijarakkan pada rantai halus dengan manik emas kecil: lambang rezeki sejak dahulu, cukup ringan untuk dipakai setiap hari.",
+  "description_zh": "三枚方孔古钱间隔串于细链，点缀小金珠，古老的招财象征，轻巧适合日常佩戴。",
+  "images": [
+    "media/uploads/products/b4363-b-three-coins-bracelet-1.webp",
+    "media/uploads/products/b4363-b-three-coins-bracelet-2.webp",
+    "media/uploads/products/b4363-b-three-coins-bracelet-3.webp"
+  ],
+  "video": "media/uploads/videos/b4363-b-three-coins-bracelet.mp4",
+  "order": 33,
+  "show": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "P4379-C",
+  "name": "Abacus Ram",
+  "name_ms": "Biri-biri Sempoa",
+  "name_zh": "算盘绵羊",
+  "collection": "cny-2027-blessings",
+  "kind": "Pendant",
+  "parts": [
+    "Curly-horned ram",
+    "Abacus body"
+  ],
+  "parts_ms": [
+    "Biri-biri bertanduk lingkar",
+    "Badan sempoa"
+  ],
+  "parts_zh": [
+    "卷角绵羊",
+    "算盘身"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "1.90 g",
+  "price": "",
+  "description": "A round little ram with a curling horn and an abacus for a body: plenty and prosperity for the Year of the Goat.",
+  "description_ms": "Biri-biri kecil yang bulat dengan tanduk berlingkar dan sempoa sebagai badannya: kemewahan dan kemakmuran untuk Tahun Kambing.",
+  "description_zh": "圆滚滚的卷角小绵羊，身体是一把算盘：羊年丰足、富贵吉祥。",
+  "images": [
+    "media/uploads/products/p4379-c-abacus-ram-1.webp",
+    "media/uploads/products/p4379-c-abacus-ram-2.webp"
+  ],
+  "video": "media/uploads/videos/p4379-c-abacus-ram.mp4",
+  "order": 28,
+  "show": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "B4365",
+  "name": "Abacus Luck Bead Bracelet",
+  "name_ms": "Rantai Tangan Manik Sempoa",
+  "name_zh": "算盘转运珠手链",
+  "collection": "cny-2027-blessings",
+  "kind": "Bracelet",
+  "parts": [
+    "Fine chain",
+    "Abacus luck bead",
+    "Diamond-cut beads"
+  ],
+  "parts_ms": [
+    "Rantai halus",
+    "Manik tuah sempoa",
+    "Manik potongan berlian"
+  ],
+  "parts_zh": [
+    "细链",
+    "算盘转运珠",
+    "车花珠"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "2.53 g",
+  "price": "",
+  "description": "A luck bead made like a tiny abacus, its little beads set in an openwork drum, between two diamond-cut beads on a fine chain.",
+  "description_ms": "Manik tuah yang dibuat seperti sempoa kecil, manik-maniknya tersusun dalam gendang kerawang, di antara dua manik potongan berlian pada rantai halus.",
+  "description_zh": "转运珠化身迷你算盘，小算珠嵌于镂空鼓身，两侧各一颗车花珠，串于细链。",
+  "images": [
+    "media/uploads/products/b4365-abacus-luck-bead-bracelet-1.webp",
+    "media/uploads/products/b4365-abacus-luck-bead-bracelet-2.webp",
+    "media/uploads/products/b4365-abacus-luck-bead-bracelet-3.webp"
+  ],
+  "video": "media/uploads/videos/b4365-abacus-luck-bead-bracelet.mp4",
+  "order": 34,
+  "show": true
+}

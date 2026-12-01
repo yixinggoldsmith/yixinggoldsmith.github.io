@@ -1,0 +1,38 @@
+{
+  "id": "N4342",
+  "name": "Gourd Tassel Necklace",
+  "name_ms": "Rantai Leher Labu Berumbai",
+  "name_zh": "葫芦流苏项链",
+  "collection": "cny-2027-blessings",
+  "kind": "Necklace",
+  "parts": [
+    "Fine chain with bar links",
+    "Gourd pendant",
+    "Tassel drops"
+  ],
+  "parts_ms": [
+    "Rantai halus dengan penyambung bar",
+    "Loket labu",
+    "Rumbai berjuntai"
+  ],
+  "parts_zh": [
+    "细链配条形链节",
+    "葫芦吊坠",
+    "流苏垂坠"
+  ],
+  "gold": "Yellow 916 gold (1C)",
+  "gold_ms": "Emas 916 kuning (1C)",
+  "gold_zh": "黄色916金（1C）",
+  "weight": "4.70 g",
+  "price": "",
+  "description": "A fine chain set with textured bar links, centred on a gourd with three tassel chains: fortune and blessings, falling softly.",
+  "description_ms": "Rantai halus dengan penyambung bar bertekstur, berpusatkan labu dengan tiga rantai rumbai: tuah dan berkat yang berjuntai lembut.",
+  "description_zh": "细链间饰纹理条形链节，中央葫芦下垂三缕流苏，福禄轻垂。",
+  "images": [
+    "media/uploads/products/n4342-gourd-tassel-necklace-1.webp",
+    "media/uploads/products/n4342-gourd-tassel-necklace-2.webp"
+  ],
+  "video": "media/uploads/videos/n4342-gourd-tassel-necklace.mp4",
+  "order": 36,
+  "show": true
+}
