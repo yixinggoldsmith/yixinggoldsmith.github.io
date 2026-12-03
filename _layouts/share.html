@@ -1,0 +1,74 @@
+---
+layout: null
+---
+{%- comment -%}
+  A designed e-brochure's own page for sharing (b/<id>/, b/<id>/ms/, b/<id>/zh/; made by share/make_share.py, since
+  3 Dec 2026). WhatsApp, Facebook and the like read its title, words and picture; a visitor is sent straight on to the
+  brochure on the website, at a page when the link ends in #<page>. A brochure switched off in the Studio sends people to
+  the e-Brochure page instead, with the website's own preview.
+{%- endcomment -%}
+{%- assign shown = site.data.home.builtin_brochures -%}
+{%- assign live = false -%}
+{%- if shown == nil -%}{%- assign live = true -%}{%- elsif shown contains page.brochure -%}{%- assign live = true -%}{%- endif -%}
+{%- if live -%}{%- assign go = 'brochure-' | append: page.brochure -%}{%- else -%}{%- assign go = 'e-brochure' -%}{%- endif -%}
+<!doctype html>
+<html lang="{{ page.html_lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<script>
+  (function () {
+    var m = /^#p?(\d{1,3})$/.exec(location.hash);
+    location.replace('/{{ page.query }}#{{ go }}' + ({{ live | jsonify }} && m ? '--' + m[1] : ''));
+  })();
+</script>
+{%- if live %}
+<title>{{ page.share_title | escape }}</title>
+<meta name="description" content="{{ page.share_desc | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yi Xing">
+<meta property="og:locale" content="{{ page.locale }}">
+<meta property="og:title" content="{{ page.share_title | escape }}">
+<meta property="og:description" content="{{ page.share_desc | escape }}">
+<meta property="og:url" content="{{ page.share_url }}">
+<meta property="og:image" content="{{ page.share_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.share_title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- else %}
+<title>Yi Xing · Beads and pipes in 916 gold</title>
+<meta name="description" content="Yi Xing: beads and pipes in 916 gold, strung into thirteen designs. Boutiques in Malaysia and Singapore.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yi Xing">
+<meta property="og:title" content="Yi Xing · Beads and pipes in 916 gold">
+<meta property="og:description" content="Yi Xing: beads and pipes in 916 gold, strung into thirteen designs. Boutiques in Malaysia and Singapore.">
+<meta property="og:url" content="https://yixinggoldsmith.github.io/">
+<meta property="og:image" content="https://yixinggoldsmith.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{%- endif %}
+<meta name="theme-color" content="#06393E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  html { color-scheme: light; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #06393E; color: #F4F0E6;
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  main { padding: 32px 24px; display: grid; gap: 18px; justify-items: center; }
+  .brand { font: 400 30px/1 Georgia, "Times New Roman", serif; letter-spacing: .02em; }
+  .brand span { color: #FDA701; }
+  p { margin: 0; color: rgba(244, 240, 230, .8); }
+  a { display: inline-block; padding: 14px 26px; background: #F4F0E6; color: #06393E; text-decoration: none;
+    font-weight: 500; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Yi <span>Xing</span></div>
+  <p>{{ page.opening | escape }}</p>
+  <a href="/{{ page.query }}#{{ go }}">{{ page.open_label | escape }}</a>
+</main>
+</body>
+</html>
